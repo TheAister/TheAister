@@ -10,5 +10,6 @@ I like figuring out how things work and building things that should probably be 
 
 - [SkipTuition](https://skiptuition.pages.dev/) — Learn without the tuition.
 - [Stop Paying](https://stop-paying.pages.dev/) — Free alternatives to paid software and services.
+- [Career Library](https://skiptuition.pages.dev/careers/) — 50 career roadmaps, 600 hands-on projects, free learning resources and US salary insights.
 
 Find me on [X](https://x.com/TheAister).
